@@ -199,7 +199,7 @@ with p1:
         min_value=10.0,
         max_value=10000000.0,
         value=5000.0,
-        step=500.0
+        step=5000.0
     )
 with p2:
     loc = st.selectbox("Region", ["Domestic", "International"])
